@@ -25,10 +25,6 @@ Their guidance and support have been instrumental in my growth and development a
 ## 🚀 Live Demo  
 [Visit the OLX UI Clone](https://your-olx-ui-clone-link.com)  
 
-## 🤝 Let's Connect  
-Feel free to connect with me on:  
-- [LinkedIn](https://www.linkedin.com/in/haider-abbas-zaidi/)  
-- [GitHub](https://github.com/haider14-9abbaas)  
 
 ---
 
